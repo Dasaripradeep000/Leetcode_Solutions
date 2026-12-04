@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0005-longest-palindromic-substring) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0227-basic-calculator-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0227-basic-calculator-ii) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
