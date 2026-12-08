@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0227-basic-calculator-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0227-basic-calculator-ii) |
+| [0507-perfect-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0507-perfect-number) |
 | [0829-consecutive-numbers-sum](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0829-consecutive-numbers-sum) |
 | [3360-stone-removal-game](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3360-stone-removal-game) |
 ## Enumeration
