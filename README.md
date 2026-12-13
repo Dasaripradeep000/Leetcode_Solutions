@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0561-array-partition](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0561-array-partition) |
 | [0930-binary-subarrays-with-sum](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0930-binary-subarrays-with-sum) |
+| [1550-three-consecutive-odds](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1550-three-consecutive-odds) |
 | [1664-ways-to-make-a-fair-array](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1664-ways-to-make-a-fair-array) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1732-find-the-highest-altitude](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1732-find-the-highest-altitude) |
