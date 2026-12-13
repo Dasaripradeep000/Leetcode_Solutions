@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1991-find-the-middle-index-in-array](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1991-find-the-middle-index-in-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2574-left-and-right-sum-differences](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/2574-left-and-right-sum-differences) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3232-find-if-digit-game-can-be-won) |
 ## Binary Search
 |  |
 | ------- |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0227-basic-calculator-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0227-basic-calculator-ii) |
 | [0507-perfect-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0507-perfect-number) |
 | [0829-consecutive-numbers-sum](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0829-consecutive-numbers-sum) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3360-stone-removal-game](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3360-stone-removal-game) |
 ## Enumeration
 |  |
