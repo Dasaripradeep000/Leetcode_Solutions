@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0090-subsets-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0090-subsets-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0561-array-partition](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0561-array-partition) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Divide and Conquer
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0561-array-partition](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0561-array-partition) |
@@ -92,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0227-basic-calculator-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0227-basic-calculator-ii) |
+| [0268-missing-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0507-perfect-number) |
 | [0829-consecutive-numbers-sum](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0829-consecutive-numbers-sum) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -109,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0930-binary-subarrays-with-sum](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0930-binary-subarrays-with-sum) |
@@ -145,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0090-subsets-ii) |
+| [0268-missing-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0268-missing-number) |
 ## Simulation
 |  |
 | ------- |
