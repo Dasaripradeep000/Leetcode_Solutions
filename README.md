@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0561-array-partition](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0561-array-partition) |
 | [0930-binary-subarrays-with-sum](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0930-binary-subarrays-with-sum) |
+| [1014-best-sightseeing-pair](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1014-best-sightseeing-pair) |
 | [1207-unique-number-of-occurrences](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1550-three-consecutive-odds](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1550-three-consecutive-odds) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0053-maximum-subarray) |
 | [0131-palindrome-partitioning](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0131-palindrome-partitioning) |
+| [1014-best-sightseeing-pair](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1014-best-sightseeing-pair) |
 ## Manacher
 |  |
 | ------- |
