@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0090-subsets-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0090-subsets-ii) |
+| [0204-count-primes](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0204-count-primes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0168-excel-sheet-column-title](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0171-excel-sheet-column-number) |
+| [0204-count-primes](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0204-count-primes) |
 | [0227-basic-calculator-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0227-basic-calculator-ii) |
 | [0268-missing-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0507-perfect-number) |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0204-count-primes) |
 | [0829-consecutive-numbers-sum](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0829-consecutive-numbers-sum) |
 ## Matrix
 |  |
@@ -204,4 +207,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
