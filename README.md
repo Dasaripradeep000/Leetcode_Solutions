@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0561-array-partition) |
 | [0766-toeplitz-matrix](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0832-flipping-an-image) |
+| [0915-partition-array-into-disjoint-intervals](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0915-partition-array-into-disjoint-intervals) |
 | [0930-binary-subarrays-with-sum](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [1014-best-sightseeing-pair](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1014-best-sightseeing-pair) |
 | [1207-unique-number-of-occurrences](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1207-unique-number-of-occurrences) |
