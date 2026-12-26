@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2574-left-and-right-sum-differences](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/2574-left-and-right-sum-differences) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1679-max-number-of-k-sum-pairs](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -154,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1679-max-number-of-k-sum-pairs](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
@@ -198,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0832-flipping-an-image](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0832-flipping-an-image) |
 | [3360-stone-removal-game](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Algorithm X
 |  |
 | ------- |
