@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3360-stone-removal-game](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0832-flipping-an-image) |
 | [3360-stone-removal-game](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3894-traffic-signal-color) |
 ## Algorithm X
 |  |
 | ------- |
