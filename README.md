@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0227-basic-calculator-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0227-basic-calculator-ii) |
+| [0459-repeated-substring-pattern](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0459-repeated-substring-pattern) |
 | [1446-consecutive-characters](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1446-consecutive-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -234,4 +235,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0204-count-primes) |
+## String Matching
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0459-repeated-substring-pattern) |
+## Z Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0459-repeated-substring-pattern) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0459-repeated-substring-pattern) |
 <!---LeetCode Topics End-->
