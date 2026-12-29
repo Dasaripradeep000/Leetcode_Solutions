@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0204-count-primes) |
 | [0227-basic-calculator-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0227-basic-calculator-ii) |
 | [0268-missing-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0268-missing-number) |
+| [0326-power-of-three](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0326-power-of-three) |
 | [0507-perfect-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0507-perfect-number) |
 | [0829-consecutive-numbers-sum](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0829-consecutive-numbers-sum) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -250,4 +251,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0459-repeated-substring-pattern) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
