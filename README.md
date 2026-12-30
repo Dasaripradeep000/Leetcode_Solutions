@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1732-find-the-highest-altitude) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1991-find-the-middle-index-in-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1446-consecutive-characters](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1446-consecutive-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3894-traffic-signal-color) |
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [1207-unique-number-of-occurrences](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3842-toggle-light-bulbs](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/3842-toggle-light-bulbs) |
@@ -219,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0561-array-partition) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Monotonic Stack
 |  |
 | ------- |
