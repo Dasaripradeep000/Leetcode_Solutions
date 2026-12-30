@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0227-basic-calculator-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0227-basic-calculator-ii) |
 | [0268-missing-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0342-power-of-four) |
 | [0507-perfect-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0507-perfect-number) |
 | [0829-consecutive-numbers-sum](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0829-consecutive-numbers-sum) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0090-subsets-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0090-subsets-ii) |
 | [0268-missing-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0342-power-of-four) |
 | [0832-flipping-an-image](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0832-flipping-an-image) |
 ## Simulation
 |  |
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0326-power-of-three](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0342-power-of-four) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
