@@ -83,6 +83,7 @@ Each problem lives in its own folder containing:
 | [0268-missing-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0350-intersection-of-two-arrays-ii) |
+| [0367-valid-perfect-square](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0367-valid-perfect-square) |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/1508-range-sum-of-sorted-subarray-sums) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/2089-find-target-indices-after-sorting-array) |
 ## Divide and Conquer
@@ -162,6 +163,7 @@ Each problem lives in its own folder containing:
 | [0268-missing-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0342-power-of-four) |
+| [0367-valid-perfect-square](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0367-valid-perfect-square) |
 | [0507-perfect-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0507-perfect-number) |
 | [0829-consecutive-numbers-sum](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0829-consecutive-numbers-sum) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/1588-sum-of-all-odd-length-subarrays) |
