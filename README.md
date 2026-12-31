@@ -303,4 +303,8 @@ Each problem lives in its own folder containing:
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0347-top-k-frequent-elements) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
