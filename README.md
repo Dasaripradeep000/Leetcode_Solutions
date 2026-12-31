@@ -37,6 +37,7 @@ Each problem lives in its own folder containing:
 | [0059-spiral-matrix-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0074-search-a-2d-matrix) |
 | [0090-subsets-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0090-subsets-ii) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0204-count-primes](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0204-count-primes) |
 | [0228-summary-ranges](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0228-summary-ranges) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0240-search-a-2d-matrix-ii) |
@@ -122,6 +123,7 @@ Each problem lives in its own folder containing:
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0053-maximum-subarray) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0131-palindrome-partitioning](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0131-palindrome-partitioning) |
 | [1014-best-sightseeing-pair](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/1014-best-sightseeing-pair) |
 ## Manacher
@@ -131,6 +133,7 @@ Each problem lives in its own folder containing:
 ## Greedy
 |  |
 | ------- |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0561-array-partition](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0561-array-partition) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/2567-minimum-score-by-changing-two-elements) |
 ## Sorting
