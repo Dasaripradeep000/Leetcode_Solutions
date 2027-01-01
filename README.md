@@ -112,6 +112,7 @@ Each problem lives in its own folder containing:
 | [0168-excel-sheet-column-title](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0171-excel-sheet-column-number) |
 | [0227-basic-calculator-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0227-basic-calculator-ii) |
+| [0389-find-the-difference](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0389-find-the-difference) |
 | [0459-repeated-substring-pattern](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0459-repeated-substring-pattern) |
 | [1446-consecutive-characters](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/1446-consecutive-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -146,6 +147,7 @@ Each problem lives in its own folder containing:
 | [0347-top-k-frequent-elements](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0350-intersection-of-two-arrays-ii) |
+| [0389-find-the-difference](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0442-find-all-duplicates-in-an-array) |
 | [0561-array-partition](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0561-array-partition) |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/1508-range-sum-of-sorted-subarray-sums) |
@@ -190,6 +192,7 @@ Each problem lives in its own folder containing:
 | [0347-top-k-frequent-elements](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0350-intersection-of-two-arrays-ii) |
+| [0389-find-the-difference](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0448-find-all-numbers-disappeared-in-an-array) |
 | [0930-binary-subarrays-with-sum](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0930-binary-subarrays-with-sum) |
@@ -238,6 +241,7 @@ Each problem lives in its own folder containing:
 | [0090-subsets-ii](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0090-subsets-ii) |
 | [0268-missing-number](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0342-power-of-four) |
+| [0389-find-the-difference](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/master/0389-find-the-difference) |
 | [0832-flipping-an-image](https://github.com/Dasaripradeep000/Leetcode_Solutions/tree/main/0832-flipping-an-image) |
 ## Simulation
 |  |
